@@ -1,0 +1,14 @@
+.body-image.no-flex {
+    flex-direction: column;
+}
+
+.body-image.no-flex .movie-selection-line {
+    margin-top: 100px;
+}
+
+@media (max-width: 768px) {
+
+    .body-image.no-flex .movie-selection-line {
+        margin-top: 200px;
+    }
+}

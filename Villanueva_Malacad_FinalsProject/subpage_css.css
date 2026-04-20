@@ -1,0 +1,227 @@
+.current-movie {
+    margin-top: 150px;
+    flex-direction: column;
+    display: flex;
+}
+
+@media (max-width: 768px) {
+
+    .current-movie {
+        margin-top: 300px;
+    }
+
+    .body-image.subpage {
+        flex-direction: column;
+    }
+
+    .carousels-sneak-peak {
+        flex-direction: column;
+    }
+}
+
+.like-dislike {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.like-dislike .btn {
+    flex: 1;
+}
+
+.btn {
+    margin: 5px 0;
+}
+
+.like-dislike .btn.active {
+    background-color: #28a745; 
+    color: white; 
+    border-color: #28a745; 
+}
+
+.like-dislike .btn.dislike.active {
+    background-color: #dc3545; 
+    color: white;
+    border-color: #dc3545;
+}
+
+.youtube-dw {
+    margin-top: 150px;
+}
+
+iframe {
+    border-radius: 15px;
+    display: flex;
+    margin: 10px 0;
+}
+
+.movie-content-description {
+    color: white;
+    font-family: "Oswald", sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.body-image.subpage {
+    gap: 10px;
+}
+
+.trailer {
+    color: white;
+    font-family: "Oswald", sans-serif;
+}
+
+.carousel {
+    width: 500px;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid #B5B1B1;
+}
+
+.carousel-inner img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.sneak-peak {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.carousels-sneak-peak {
+    display: flex;
+}
+
+.cast-line {
+    border-top: 2px solid white;
+    height: 1px;
+}
+
+.carousels-sneak-peak {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+@media (max-width: 768px) {
+    .carousels-sneak-peak {
+        flex-direction: column; 
+        align-items: center; 
+    }
+
+    .carousel {
+        width: 100%; 
+        height: auto; 
+        max-width: 90%; 
+    }
+
+    .casts {
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .casts img {
+        width: 100px; 
+        height: 150px;
+        margin: 10px;
+    }
+
+    .casts-description p {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .casts img {
+        width: 80px;
+        height: 120px;
+    }
+}
+
+.footer {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: "Oswald", sans-serif;
+}
+
+.footer-movie-name {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.casts-description {
+    display: flex;
+    color: white;
+    text-align: center;
+    gap: 10px;
+    font-family: "Oswald", sans-serif;
+}
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 800px; 
+    background-color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.modal-content video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); 
+    z-index: 999; 
+}
+
+body.modal-active {
+    overflow: hidden;  
+    pointer-events: none; 
+}
